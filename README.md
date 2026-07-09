@@ -4,7 +4,7 @@ This project contains a small email spam classification demo built around the Na
 
 ## Contents
 
-- [email_classification_using_NaiveBayed.ipynb](email_classification_using_NaiveBayed.ipynb) - notebook with the classification workflow
+- [email_classification_using_NaiveBayes.ipynb](email_classification_using_NaiveBayes.ipynb) - notebook with the classification workflow
 - [email_spam_dataset.csv](email_spam_dataset.csv) - dataset used for training and testing
 - [index.html](index.html) - lightweight theorem/demo page
 - [LICENSE](LICENSE) - project license
